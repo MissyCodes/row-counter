@@ -1,0 +1,55 @@
+body {
+    background-image: url("yarn.jpeg");
+    background-size: cover;
+    font-family: Segoe UI, Helvetica Neue, -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, Cantarell, Open Sans, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+}
+
+.container {
+    max-width:80%;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    padding-top:10px;
+    padding-bottom: 10px;
+    border: 5px solid lightblue;
+    background: rgba(255, 255, 255, .8);
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    border: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: lightblue;
+    border-color: blue
+}
+
+#save-btn {
+    background: lightcoral;
+}
+
+#save-el {
+    color: black;
+}
+
